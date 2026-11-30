@@ -1,4 +1,4 @@
-function mametti() {document.getElementById('photo').innerHTML =
-  '<img src="sakura.jpg" width="300">';}
-function himawari() {document.getElementById('photo').innerHTML =
-  '<img src="himawari.jpg" width="300">';}
+function mametti69() {document.getElementById('photo').innerHTML =
+  '<img src="まめっち_書き出し正方形.png">';}
+function kutipatti69() {document.getElementById('photo').innerHTML =
+  '<img src="くちぱっち_書き出し正方形.png.png">';}
