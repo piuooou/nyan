@@ -1,3 +1,3 @@
 function imgchange1() {
-  document.getElementById('logo').src = 'LightBulb.jpg;
+  document.getElementById('logo').src = 'light-bulb-on-off-png.png;
     }
