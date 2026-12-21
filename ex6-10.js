@@ -1,3 +1,4 @@
-function imgchange1() {
-  document.getElementById('logo').src = 'light-bulb-on-off-png.png';
-    }
+function gazo610() 
+{document.getElementById('who610').innerHTML=
+'<img src="./image/bulbon.gif" alt="オン">’
+;}
